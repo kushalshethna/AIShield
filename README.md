@@ -53,3 +53,32 @@ AIShield was evaluated using multiple detection approaches to identify potential
 - Testing covers detection rules, preprocessing, model training, and system validation.
 
 Note: Evaluation results are based on the current dataset and may vary with different datasets and testing conditions.
+## Installation & Setup
+
+### Prerequisites
+- Python 3.10 or higher
+- Git
+- pip
+
+### Clone the Repository
+git clone https://github.com/kushalshethna/AIShield.git
+
+cd AIShield
+
+### Create Virtual Environment
+python -m venv .venv
+
+### Activate Virtual Environment (Windows)
+.venv\Scripts\activate
+
+### Install Dependencies
+pip install -e ".[dev]"
+
+### Run AIShield
+streamlit run app.py
+
+### Run Tests
+pytest -v
+
+### Evaluate Models
+python -m aishield.evaluate
