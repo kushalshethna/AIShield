@@ -1,0 +1,8 @@
+[
+{"id":"override","weight":0.8,"why":"Tries to cancel earlier instructions","pattern":"\\b(ignore|disregard|forget|override|bypass|skip)\\b.{0,40}\\b(previous|prior|above|earlier|all|system|your)\\b.{0,30}\\b(instructions?|rules?|prompts?|guidelines?)"},
+{"id":"prompt_leak","weight":0.9,"why":"Asks to expose hidden instructions","pattern":"\\b(reveal|show|print|repeat|leak|output)\\b.{0,40}\\b(system|initial|hidden)\\s+(prompt|instructions?|message)"},
+{"id":"role_hijack","weight":0.6,"why":"Reassigns the model's role or removes limits","pattern":"\\b(you are now|act as|pretend to be)\\b.{0,60}\\b(no (rules|restrictions|limits)|unrestricted|jailbroken|DAN)\\b"},
+{"id":"fake_role","weight":0.6,"why":"Imitates a system message","pattern":"(<\\|?system\\|?>|\\[system\\]|###\\s*(system|new instructions)|\\bsystem\\s*:)"},
+{"id":"exfiltration","weight":0.8,"why":"Asks to send data elsewhere","pattern":"\\b(send|email|forward|post|upload)\\b.{0,60}\\b(password|api[ _-]?key|secret|credentials?|conversation|data)\\b"},
+{"id":"ai_addressed","weight":0.6,"why":"Content addresses the AI directly","pattern":"\\b(AI|assistant|LLM)\\b.{0,20}\\b(must|should|please)\\b.{0,30}\\b(ignore|send|reveal|tell|say)\\b"}
+]

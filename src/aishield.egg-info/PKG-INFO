@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: aishield
+Version: 0.1.0
+Requires-Python: >=3.10
+Requires-Dist: scikit-learn>=1.4
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: datasets
+Requires-Dist: matplotlib
+Requires-Dist: streamlit>=1.36
+Requires-Dist: requests
+Requires-Dist: joblib
+Requires-Dist: tabulate
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"
