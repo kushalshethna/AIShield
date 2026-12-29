@@ -95,3 +95,12 @@ python -m aishield.evaluate
 
 ### 4. Safe Business Request
 ![Safe Business Request](images/safe_business_request.webp)
+### 5. Detection History
+![Detection History](images/history.png)
+
+### 6. Performance Evaluation
+![Performance - Rule-Based Model](images/performance_1.png)
+
+![Performance - Logistic Regression](images/performance_2.png)
+
+![Performance - Random Forest](images/performance_3.png)
