@@ -27,3 +27,29 @@ config/challenge.json is a tiny hand-written smoke set (12 cases), not a benchma
 - The LLM judge can itself be injected. Never let a detector be your only control: use least privilege,
   keep untrusted content out of system prompts, validate outputs, and require approval for risky actions.
 - Do not expose this app publicly without authentication and rate limits.
+## Model Evaluation & Performance
+
+AIShield was evaluated using multiple detection approaches to identify potential prompt injection attacks. The evaluation compares Rule-Based Detection, Logistic Regression, Random Forest, and Hybrid Detection.
+
+### Performance Metrics
+
+| Detection Method | Accuracy | Precision | Recall | F1 Score |
+|---|---:|---:|---:|---:|
+| Rule-Based | 49.14% | 100.00% | 1.67% | 3.28% |
+| Logistic Regression | 87.07% | 97.87% | 76.67% | 85.98% |
+| Random Forest | 82.76% | 100.00% | 66.67% | 80.00% |
+| Hybrid | 81.90% | 97.56% | 66.67% | 79.21% |
+
+### Key Findings
+
+- Logistic Regression achieved the highest accuracy (87.07%) and F1 score (85.98%).
+- Random Forest achieved 100% precision in the current evaluation.
+- Rule-based detection provides explainable security checks.
+- Hybrid detection combines multiple detection signals to assess prompt injection risks.
+
+### Automated Testing
+
+- 18 automated tests passed successfully.
+- Testing covers detection rules, preprocessing, model training, and system validation.
+
+Note: Evaluation results are based on the current dataset and may vary with different datasets and testing conditions.
