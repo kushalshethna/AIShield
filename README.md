@@ -82,3 +82,16 @@ pytest -v
 
 ### Evaluate Models
 python -m aishield.evaluate
+## Detection Examples
+
+### 1. Instruction Override
+![Instruction Override](images/instruction_override.webp)
+
+### 2. Role Manipulation
+![Role Manipulation](images/role_manipulation.png)
+
+### 3. Data Extraction
+![Data Extraction](images/data_extraction.png)
+
+### 4. Safe Business Request
+![Safe Business Request](images/safe_business_request.webp)
